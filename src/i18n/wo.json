@@ -1,0 +1,59 @@
+{
+  "app": { "name": "Senegal Quiz" },
+  "onboarding": {
+    "title": "Dal di Senegal Quiz",
+    "subtitle": "Xam-xam ci àdduna Senegal",
+    "selectLang": "Tànn làkk bi"
+  },
+  "home": {
+    "title": "Yëngu-yëngu",
+    "apprendre": "Jàng",
+    "jouer": "Nangu"
+  },
+  "learning": {
+    "title": "Jàng",
+    "ready": "Mbugal ngir nangu",
+    "card": "Fiche {{current}}/{{total}}"
+  },
+  "quiz": {
+    "title": "Nangu",
+    "question": "Laaj {{current}}/{{total}}",
+    "validate": "Tontu",
+    "next": "Rëkk",
+    "finish": "Gis nékh",
+    "correct": "Tontu bu baax!",
+    "incorrect": "Tontu bu bon",
+    "explanation": "Natal"
+  },
+  "results": {
+    "title": "Nékh",
+    "score": "Saàba: {{correct}}/{{total}}",
+    "percentage": "{{percent}}% tontu yu baax",
+    "review": "Wël ni xëma woo",
+    "retry": "Nangu new",
+    "home": "Dëkkando"
+  },
+  "progress": {
+    "title": "Yégu",
+    "completed": "Nangu yu jeex",
+    "rate": "Taux de réussite",
+    "noData": "Amul lenn"
+  },
+  "settings": {
+    "title": "Jubbanti",
+    "language": "Làkk",
+    "reset": "Faral yégu bi",
+    "resetConfirm": "Mën nga dal di faral yégu bi ?",
+    "about": "Ci saabu",
+    "version": "Versiyon 1.0"
+  },
+  "common": {
+    "error": "Ngelaw la sos. Nañu ko indil."
+  },
+  "themes": {
+    "precolonial": "Royuumu",
+    "colonization": "Faransi mbégte",
+    "independence": "Independent",
+    "culture": "Kosmopolitan"
+  }
+}

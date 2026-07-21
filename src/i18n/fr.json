@@ -1,0 +1,59 @@
+{
+  "app": { "name": "Senegal Quiz" },
+  "onboarding": {
+    "title": "Bienvenue sur Senegal Quiz",
+    "subtitle": "Teste et enrichis tes connaissances sur l'histoire du Sénégal",
+    "selectLang": "Choisis ta langue"
+  },
+  "home": {
+    "title": "Thèmes",
+    "apprendre": "Apprendre",
+    "jouer": "Jouer"
+  },
+  "learning": {
+    "title": "Apprentissage",
+    "ready": "Prêt pour le quiz",
+    "card": "Fiche {{current}}/{{total}}"
+  },
+  "quiz": {
+    "title": "Quiz",
+    "question": "Question {{current}}/{{total}}",
+    "validate": "Valider",
+    "next": "Suivant",
+    "finish": "Voir les résultats",
+    "correct": "Bonne réponse !",
+    "incorrect": "Mauvaise réponse",
+    "explanation": "Explication"
+  },
+  "results": {
+    "title": "Résultats",
+    "score": "Score : {{correct}}/{{total}}",
+    "percentage": "{{percent}}% de bonnes réponses",
+    "review": "Revoir les erreurs",
+    "retry": "Rejouer",
+    "home": "Accueil"
+  },
+  "progress": {
+    "title": "Progression",
+    "completed": "Quiz complétés",
+    "rate": "Taux de réussite",
+    "noData": "Aucune donnée pour le moment"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "language": "Langue",
+    "reset": "Réinitialiser la progression",
+    "resetConfirm": "Es-tu sûr de vouloir tout effacer ?",
+    "about": "À propos",
+    "version": "Version 1.0"
+  },
+  "common": {
+    "error": "Une erreur est survenue. Veuillez réessayer."
+  },
+  "themes": {
+    "precolonial": "Royaumes précoloniaux",
+    "colonization": "Colonisation française",
+    "independence": "Indépendance",
+    "culture": "Culture et traditions"
+  }
+}

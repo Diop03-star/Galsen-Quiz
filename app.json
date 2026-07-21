@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Senegal Quiz",
+    "slug": "senegal-quiz",
+    "scheme": "senegal-quiz",
+    "main": "expo-router/entry",
+    "plugins": [
+      "expo-sqlite"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.senegalquiz.app",
+      "minimumVersion": "14.0"
+    },
+    "android": {
+      "package": "com.senegalquiz.app",
+      "versionCode": 1,
+      "minSdkVersion": 26,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

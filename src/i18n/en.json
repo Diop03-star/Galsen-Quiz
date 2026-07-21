@@ -1,0 +1,59 @@
+{
+  "app": { "name": "Senegal Quiz" },
+  "onboarding": {
+    "title": "Welcome to Senegal Quiz",
+    "subtitle": "Test and enrich your knowledge of Senegal's history",
+    "selectLang": "Choose your language"
+  },
+  "home": {
+    "title": "Themes",
+    "apprendre": "Learn",
+    "jouer": "Play"
+  },
+  "learning": {
+    "title": "Learning",
+    "ready": "Ready for the quiz",
+    "card": "Card {{current}}/{{total}}"
+  },
+  "quiz": {
+    "title": "Quiz",
+    "question": "Question {{current}}/{{total}}",
+    "validate": "Submit",
+    "next": "Next",
+    "finish": "See results",
+    "correct": "Correct answer!",
+    "incorrect": "Wrong answer",
+    "explanation": "Explanation"
+  },
+  "results": {
+    "title": "Results",
+    "score": "Score: {{correct}}/{{total}}",
+    "percentage": "{{percent}}% correct answers",
+    "review": "Review mistakes",
+    "retry": "Play again",
+    "home": "Home"
+  },
+  "progress": {
+    "title": "Progress",
+    "completed": "Completed quizzes",
+    "rate": "Success rate",
+    "noData": "No data yet"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "reset": "Reset progress",
+    "resetConfirm": "Are you sure you want to erase everything?",
+    "about": "About",
+    "version": "Version 1.0"
+  },
+  "common": {
+    "error": "An error occurred. Please try again."
+  },
+  "themes": {
+    "precolonial": "Pre-colonial Kingdoms",
+    "colonization": "French Colonization",
+    "independence": "Independence",
+    "culture": "Culture and Traditions"
+  }
+}
