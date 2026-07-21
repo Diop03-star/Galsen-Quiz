@@ -26,6 +26,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9234bcd8-6aa3-4a90-85c2-ceaf5f4b0618"
+      }
+    },
+    "owner": "diopdiuba"
   }
 }
