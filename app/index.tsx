@@ -1,10 +1,24 @@
-import { View, Text } from 'react-native'
+import { useEffect } from 'react'
+import { View, ActivityIndicator } from 'react-native'
+import { router } from 'expo-router'
+import { useAppStore } from '../src/stores/useAppStore'
 
 export default function Index() {
+  const { isOnboarded, loaded } = useAppStore()
+
+  useEffect(() => {
+    if (loaded) {
+      if (isOnboarded) {
+        router.replace('/(tabs)')
+      } else {
+        router.replace('/onboarding')
+      }
+    }
+  }, [loaded, isOnboarded])
+
   return (
-    <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: '#fff' }}>
-      <Text style={{ fontSize: 24, color: '#006241', fontWeight: 'bold' }}>Galsen Quiz</Text>
-      <Text style={{ fontSize: 16, color: '#666', marginTop: 8 }}>Hello World!</Text>
+    <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
+      <ActivityIndicator size="large" />
     </View>
   )
 }
